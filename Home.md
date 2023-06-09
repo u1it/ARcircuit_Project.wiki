@@ -43,12 +43,55 @@ Welcome to the Electronic-circuit-education wiki!
 ![image](https://github.com/ua1it/ARcircuit_Project/assets/75177296/5de5a245-ef10-47b1-adf3-a4fab7846379)
 ***
 >### Implementation
+- App Development Part
+    - AR in Mobile Application
+    
+       Previously, AR Core provided by Android was intended to be used, but most Android devices now cannot install AR core, so they had to explore new libraries. Then,  we found that ar could be implemented through the reaction native's viroar, and started to implement development.
+    
+       First of all, AR was unable to use an emulator because it needed camera support, and it could be checked by connecting a device.
+    Since the various package version information supporting the Viro AR library was limited, it went through a lot of trial and error, and through this, it found the version information running Viro AR completely.
+    
+       ViroARScene Navigator was applied to use custom 2D components in Viro, and ViroARScene was used to render and control AR nodes.
+    In ViroARScene, various custom graphics settings such as light sources and camera perspectives could be applied.
+    Each AR model is converted into a model within ViroNode, which uses gltf.
+    
+    ```jsx
+       <ViroARScene ref={(scene)=>{this.scene = scene}} onClick={this._onClick}>
+                       <ViroAmbientLight color={"#aaaaaa"} influenceBitMask={1} />
+                       {getComponentList}
+                   </ViroARScene>
+    ```
+    
+    - StoryBoard
+    
+    
+       ![스크린샷 2023-06-10 오전 12 43 35](https://github.com/ua1it/ARcircuit_Project/assets/31121701/6ae691e3-1f9a-410e-b3ff-c8163517e04e)
+
+       AR View is applied in the Home Screen to distinguish between Detect and Base.    
+       - Detect is to detect devices that exist
+       - Base starts from scratch.
+    - Device Camera Operation
+    
+       Now, it is necessary to send the user's camera screen to the server to recognize the board or recognize the user's hand movements, and in this process, Viro Camera and the user Camera provide different Views and found that the frames are different. We couldn't drive both at the same time.
+    
+       Therefore, a method of controlling the web-linked screen by operating an opencv by linking a mobile phone camera to the web has been devised.
+    
+       The method was to control the cell phone on the web through scrcpy.
+
+       ![스크린샷 2023-06-10 오전 12 48 16](https://github.com/ua1it/ARcircuit_Project/assets/31121701/b3d342ec-6afe-4d32-bc36-49fecf52f271)
+    
+       1. Camera navigates plane when app launches.
+       2. Smile AR model appears when the user clicks on the screen after plane navigation
+
+
 ***
 >### Demo video
 ***
 >### Technology
 
+
 * Detection Part
+
 ![image](https://user-images.githubusercontent.com/75177296/173188274-538ff20e-5cea-41e0-bbb9-def4f7a57b66.png)
 
 >We think yolo's simple processing would be good because we need to provide quick parts after inputting the input.
@@ -70,12 +113,7 @@ Welcome to the Electronic-circuit-education wiki!
 >However, ARCore does not provide an environment to recognize real-time 3D objects.
 >ARKit provides a development environment for object tracking (3D object detection) from World Tracking.
 
->As a result of the Scanning and Detection 3D Objects Sample Code test, the recognition rate is not bad, so it should be developed in an iOS environment.
-
-![Manomoton](https://user-images.githubusercontent.com/44600564/173209905-f6e5a2e1-dc5c-4287-b4c4-a0bcbf8e9888.png)
-
->Maybe we use ManoMotion SDK Community Editon for manipulate Virtual Object with user hands.
->
->ManoMotion enables real-time 2D/3D hand tracking and gesture control Minimal computing and power requirements Standard sensors, no dedicated hardware.
+>### Marketing
+> Write about Marketing part
 ***
 >### References
