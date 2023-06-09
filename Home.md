@@ -41,9 +41,11 @@ Welcome to the Electronic-circuit-education wiki!
 ***
 >### Technical flow
 ![image](https://github.com/ua1it/ARcircuit_Project/assets/75177296/5de5a245-ef10-47b1-adf3-a4fab7846379)
->### How to start
+***
 >### UI/UX & feature
+***
 >### Demo video
+***
 >### Technology
 
 * Detection Part
@@ -75,5 +77,5 @@ Welcome to the Electronic-circuit-education wiki!
 >Maybe we use ManoMotion SDK Community Editon for manipulate Virtual Object with user hands.
 >
 >ManoMotion enables real-time 2D/3D hand tracking and gesture control Minimal computing and power requirements Standard sensors, no dedicated hardware.
-
+***
 >### References
