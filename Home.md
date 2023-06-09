@@ -55,12 +55,12 @@ Welcome to the Electronic-circuit-education wiki!
     In ViroARScene, various custom graphics settings such as light sources and camera perspectives could be applied.
     Each AR model is converted into a model within ViroNode, which uses gltf.
     
-    ```jsx
+       ```jsx
        <ViroARScene ref={(scene)=>{this.scene = scene}} onClick={this._onClick}>
                        <ViroAmbientLight color={"#aaaaaa"} influenceBitMask={1} />
                        {getComponentList}
-                   </ViroARScene>
-    ```
+       </ViroARScene>
+       ```
     
     - StoryBoard
     
