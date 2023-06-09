@@ -39,11 +39,10 @@ Welcome to the Electronic-circuit-education wiki!
 * High-risk cost replacement
 * Inducing proactive and active learning
 ***
-
+>### Technical flow
+>### UI/UX & feature
+>### Demo video
 >### Technology
-
-*Overall flow
-![image](https://user-images.githubusercontent.com/75177296/173126762-19ed1cc6-43c7-4fe1-a0ff-ceb5e9dfdae8.png)
 
 * Detection Part
 ![image](https://user-images.githubusercontent.com/75177296/173188274-538ff20e-5cea-41e0-bbb9-def4f7a57b66.png)
@@ -74,3 +73,5 @@ Welcome to the Electronic-circuit-education wiki!
 >Maybe we use ManoMotion SDK Community Editon for manipulate Virtual Object with user hands.
 >
 >ManoMotion enables real-time 2D/3D hand tracking and gesture control Minimal computing and power requirements Standard sensors, no dedicated hardware.
+
+>### References
