@@ -41,7 +41,7 @@ Welcome to the Electronic-circuit-education wiki!
 ***
 >### Technical flow
 ![image](https://github.com/ua1it/ARcircuit_Project/assets/75177296/5de5a245-ef10-47b1-adf3-a4fab7846379)
-
+>### How to start
 >### UI/UX & feature
 >### Demo video
 >### Technology
