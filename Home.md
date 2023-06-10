@@ -83,6 +83,7 @@ Welcome to the Electronic-circuit-education wiki!
        1. Camera navigates plane when app launches.
        2. Smile AR model appears when the user clicks on the screen after plane navigation
     - Detection Operation
+
        When the user tries to detect the components using the camera the server gets a screenshot of the camera. And using best.pt that we trained, 
        detect the components and present the list.
 
