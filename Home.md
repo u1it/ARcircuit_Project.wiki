@@ -102,6 +102,10 @@ Welcome to the Electronic-circuit-education wiki!
 
 >This model will provide the components list for the user.
 
+![image](https://github.com/ua1it/ARcircuit_Project/assets/75177296/5ce4d5c8-5b27-490c-b000-54bbddd56601)
+
+We used about 2760 custom images for training.
+
 * Graphic Part
 >Use AR visualizaion's key technologies
 >   
