@@ -92,11 +92,11 @@ Welcome to the Electronic-circuit-education wiki!
 
 * Detection Part
 
-![image](https://user-images.githubusercontent.com/75177296/173188274-538ff20e-5cea-41e0-bbb9-def4f7a57b66.png)
+![image](https://github.com/ua1it/ARcircuit_Project/assets/75177296/09d10f55-06e8-4e4f-b818-f68033eabdaf)
 
 >We think yolo's simple processing would be good because we need to provide quick parts after inputting the input.
 
->For education, it is expected that it will be good to hold a bounding box as there are many cases of assembling an electric circuit on a breadboard.
+>This model will provide the components list for the user.
 
 * Graphic Part
 >Use AR visualizaion's key technologies
